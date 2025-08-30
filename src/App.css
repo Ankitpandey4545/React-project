@@ -1,0 +1,132 @@
+ /* body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+h1, h2 {
+  color: #222;
+}
+
+header {
+  background: #0b1020;
+  padding: 1rem;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 0 4px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:first-of-type {
+  background: #3498db;
+  color: white;
+}
+
+button:last-of-type {
+  background: #e74c3c;
+  color: white;
+}
+
+form input {
+  padding: 8px;
+  margin: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  background: #2ecc71;
+  color: white;
+  margin-left: 8px;
+} */
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+h1, h2 {
+  color: #222;
+}
+
+header {
+  background: #0b1020;
+  padding: 1rem;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 0 4px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Buttons color */
+button.add {
+  background-color: #2ecc71; /* Add User = Green */
+  color: white;
+}
+
+button.edit {
+  background-color: #3498db; /* Edit = Blue */
+  color: white;
+}
+
+button.delete {
+  background-color: #e74c3c; /* Delete = Red */
+  color: white;
+}
+
+form input {
+  padding: 8px;
+  margin: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
